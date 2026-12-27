@@ -1,5 +1,5 @@
 /* Service worker: guarda la app para jugar sin conexión */
-const VERSION = 'asedio-estelar-v1';
+const VERSION = 'asedio-estelar-v2';
 const ARCHIVOS = [
   './',
   './index.html',
