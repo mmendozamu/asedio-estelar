@@ -4,7 +4,9 @@ Un juego arcade a la antigua: cinco filas de naves, cuatro búnkeres y poca paci
 
 **[Jugar ahora](https://mmendozamu.github.io/asedio-estelar/)**
 
-<img src="img/captura.png" width="320" alt="Partida de Asedio Estelar: cinco filas de naves de colores sobre cuatro búnkeres naranjos">
+<img src="img/partida.gif" width="480" alt="Partida de Asedio Estelar en movimiento: la nave verde dispara a cinco filas de naves de colores y se cubre tras cuatro búnkeres naranjos">
+
+[Ver el video y mis otros proyectos](https://mmendozamu.github.io/proyectos/#asedio-estelar)
 
 ## Cómo se juega
 
